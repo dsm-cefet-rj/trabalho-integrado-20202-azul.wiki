@@ -16,14 +16,14 @@ O jogo pode ser acessado via navegador e isso facilita o acesso dos jogadores pa
 Projeto só terá retorno dos investimentos gastos no final dele após completar a loja com as microtransações que irá gerar retorno financeiro por meio de compra de recursos do jogo com dinheiro.
 
 
-## Concorrência
+### Concorrência
 
 Existem alguns jogos do estilo web RPG que fazem sucesso há um bom tempo nesse mercado e reúnem a maior parte de pessoas que gostam de jogos desse estilo. Um exemplo de concorrente desse estilo é o The Crims, jogo consolidado nessa área desde 2000 e Naruto arena.
 
 
-## Mercado
+### Mercado
 
-O mercado para esse gênero ode jogo era grande de 2000-2010. No entanto, o mercado diminuiu bastante nos últimos anos fazendo com que seja mais complicado atrair bons retornos considerando o público menor.
+O mercado para esse gênero de jogo era grande de 2000-2010. No entanto, o mercado diminuiu bastante nos últimos anos fazendo com que seja mais complicado atrair bons retornos considerando o público menor.
 
 
 ## Viabilidade do Projeto
@@ -31,10 +31,10 @@ O mercado para esse gênero ode jogo era grande de 2000-2010. No entanto, o merc
 Para calcular e estimar a viabilidade do projeto, levamos em consideração que o período de desenvolvimento do jogo seria de 5 meses, como investimento inicial, pensamos nos equipamentos necessários para os programadores poderem trabalhar, logo, temos a compra de 3 computadores no valor estimado de R$ 3000,00 cada, totalizando um investimento inicial de R$ 9000,00.
 
 
-Como gastos constantes se encontram os salários dos desenvolvedores, que calculamos como R$ 4500,00 cada e dos gerentes do projeto onde estimamos R$ 4000,00 cada, assim como a hospedagem do jogo em um servidor, custando em torno de R$ 20,00 por mês, sendo cobrado apenas após o prazo de 5 meses com o jogo sendo lançado e consequentemente necessitando que o site seja hospedado. 
+Como gastos constantes, se encontram os salários dos desenvolvedores, que calculamos como R$ 4500,00 cada e dos gerentes do projeto onde estimamos R$ 4000,00 cada, assim como a hospedagem do jogo em um servidor, custando em torno de R$ 20,00 por mês, sendo cobrado apenas após o prazo de 5 meses com o jogo sendo lançado e consequentemente necessitando que o site seja hospedado. 
 
 
-Após o lançamento do jogo, estimamos um aumento de 200 jogadores por mês até o 15º mês e a partir do 16º mês até o final do período de 24 meses, um aumento de 250 jogadores por mês, onde em cada mês a quarta parte da base de jogadores gasta aproximadamente R$ 50,00 em microtransações.
+Após o lançamento do jogo, estimamos um aumento de 200 jogadores por mês até o 15º mês e a partir do 16º mês até o final do período de 24 meses, um aumento de 250 jogadores por mês, onde em cada mês a quarta parte da base de jogadores gasta aproximadamente R$ 50,00 em microtransações. Convertemos a taxa anual de 2% para uma taxa mensal de 0,165%.
 
 
 | Período (Meses)  |  Fluxo de caixa  |  Valor presente |  VP Acumulado |
@@ -69,3 +69,5 @@ Após o lançamento do jogo, estimamos um aumento de 200 jogadores por mês até
 |    :---:     |     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |
 |  R$ 9,000.00    | 0.165%     |  -R$ 17,601.15      | -R$ 26,601.15        |-1.956|null            |
 
+
+Após a realização dos cálculos, percebemos um Valor Presente Líquido de -R$ 26,601.15 o que por si só torna o projeto não lucrativo para um período de 24 meses, como Índice Benefício-Custo calculamos -1.956, o que nos diz que a cada 1 real investido temos um retorno de -R$ 1,95, nos confirmando mais uma vez da inviabilidade econômica do projeto e por fim temos que como o projeto não é lucrativo dentro do período de tempo proposto, o Período de Retorno não existe.
