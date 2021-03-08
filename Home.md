@@ -1,4 +1,4 @@
-# Iniciação de Projeto (Business Case)
+# Iniciação de Projeto (_Business Case_)
 
 ## Benefícios
 
@@ -29,7 +29,7 @@ O mercado para esse gênero de jogo era grande de 2000-2010. No entanto, o merca
 Para calcular e estimar a viabilidade do projeto, levamos em consideração que o período de desenvolvimento do jogo seria de 5 meses, como investimento inicial, pensamos nos equipamentos necessários para os programadores poderem trabalhar, logo, temos a compra de 3 computadores no valor estimado de R$ 3,000.00 cada, totalizando um investimento inicial de R$ 9,000.00.
 
 
-Como gastos constantes, se encontram os salários dos desenvolvedores, que calculamos como R$ 4,500.00 cada e dos gerentes do projeto onde estimamos R$ 4,000.00 cada, assim como a hospedagem do jogo em um servidor, custando em torno de R$ 20,00 por mês, sendo cobrado apenas após o prazo de 5 meses com o jogo sendo lançado e consequentemente necessitando que o site seja hospedado. 
+Como gastos constantes, se encontram os salários dos desenvolvedores, que calculamos como R$ 4,500.00 cada e dos gerentes do projeto onde estimamos R$ 4,000.00 cada, assim como a hospedagem do jogo em um servidor, custando em torno de R$ 20.00 por mês, sendo cobrado apenas após o prazo de 5 meses com o jogo sendo lançado e consequentemente necessitando que o site seja hospedado. 
 
 
 Após o lançamento do jogo, estimamos um aumento de 200 jogadores por mês até o 15º mês e a partir do 16º mês até o final do período de 24 meses, um aumento de 250 jogadores por mês, onde em cada mês a quarta parte da base de jogadores gasta aproximadamente R$ 50.00 em microtransações. Convertemos a taxa anual de 2% para uma taxa mensal de 0,165%.
