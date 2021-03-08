@@ -25,6 +25,18 @@ Existem alguns jogos do estilo web RPG que fazem sucesso há um bom tempo nesse 
 
 O mercado para esse gênero ode jogo era grande de 2000-2010. No entanto, o mercado diminuiu bastante nos últimos anos fazendo com que seja mais complicado atrair bons retornos considerando o público menor.
 
+
+## Viabilidade do Projeto
+
+Para calcular e estimar a viabilidade do projeto, levamos em consideração que o período de desenvolvimento do jogo seria de 5 meses, como investimento inicial, pensamos nos equipamentos necessários para os programadores poderem trabalhar, logo, temos a compra de 3 computadores no valor estimado de R$ 3000.00 cada, totalizando um investimento inicial de R$ 9000.00.
+
+
+Como gastos constantes se encontram os salários dos desenvolvedores, que calculamos como 4500 cada e dos gerentes do projeto onde estimamos 4000 cada, assim como a hospedagem do jogo em um servidor, custando em torno de 20 por mês, sendo cobrado apenas após o prazo de 5 meses com o jogo sendo lançado e consequentemente necessitando que o site seja hospedado. 
+
+
+Após o lançamento do jogo, estimamos um aumento de 200 jogadores por mês até o 15º mês e a partir do 16º mês até o final do período de 24 meses, um aumento de 250 jogadores por mês, onde em cada mês a quarta parte da base de jogadores gasta aproximadamente 50 reais em microtransações.
+
+
 | Período (Meses)  |  Fluxo de caixa  |  Valor presente |  VP Acumulado |
 | :-------------------: | :-------------------: | :-------------------: | :-------------------: |
 |  0 |  -R$ 9,000.00  |  -R$ 9,000.00  | 	-R$ 9,000.00  |
