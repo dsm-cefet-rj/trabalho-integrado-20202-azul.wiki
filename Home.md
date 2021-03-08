@@ -36,6 +36,7 @@ Como gastos constantes, se encontram os salários dos desenvolvedores, que calcu
 
 Após o lançamento do jogo, estimamos um aumento de 200 jogadores por mês até o 15º mês e a partir do 16º mês até o final do período de 24 meses, um aumento de 250 jogadores por mês, onde em cada mês a quarta parte da base de jogadores gasta aproximadamente R$ 50,00 em microtransações. Convertemos a taxa anual de 2% para uma taxa mensal de 0,165%.
 
+***
 
 | Período (Meses)  |  Fluxo de caixa  |  Valor presente |  VP Acumulado |
 | :-------------------: | :-------------------: | :-------------------: | :-------------------: |
@@ -69,5 +70,6 @@ Após o lançamento do jogo, estimamos um aumento de 200 jogadores por mês até
 |    :---:     |     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |
 |  R$ 9,000.00    | 0.165%     |  -R$ 17,601.15      | -R$ 26,601.15        |-1.956|null            |
 
+***
 
 Após a realização dos cálculos, percebemos um Valor Presente Líquido de -R$ 26,601.15 o que por si só torna o projeto não lucrativo para um período de 24 meses, como Índice Benefício-Custo calculamos -1.956, o que nos diz que a cada 1 real investido temos um retorno de -R$ 1,95, nos confirmando mais uma vez da inviabilidade econômica do projeto e por fim temos que como o projeto não é lucrativo dentro do período de tempo proposto, o Período de Retorno não existe.
