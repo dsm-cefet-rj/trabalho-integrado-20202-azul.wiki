@@ -1,12 +1,12 @@
 # Iniciação de Projeto (Business Case)
 
-## Beneficios
+## Benefícios
 
-Jogo free to play
+### Jogo free to play
 O fato do jogo ser free to play e existir uma loja em que se pode gastar dinheiro opcionalmente atrai muitos jogadores que não gostam de ter que pagar para jogar os jogos. 
-Concorrência
+### Concorrência
 Apesar de existir jogos do mesmo genêro que são consolidados nesse mercado, existem poucos. Sendo assim, caso o jogo se destaque e atraia a atenção dos jogadores, é possível fazer sucesso e obter um retorno financeiro de forma mais rápida após a finalização do projeto.
-Jogo browser
+### Jogo browser
 O jogo pode ser acessado via navegador e isso facilita o acesso dos jogadores para testar o jogo considerando que não precisam baixar, instalar os drivers para jogar o jogo.
 
 
