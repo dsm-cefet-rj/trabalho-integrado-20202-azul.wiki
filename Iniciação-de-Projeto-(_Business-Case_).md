@@ -1,5 +1,3 @@
-# Iniciação de Projeto (_Business Case_)
-
 ## Benefícios
 
 ### Jogo _free to play_
