@@ -68,6 +68,8 @@ Após o lançamento do jogo, estimamos um aumento de 200 jogadores por mês até
 |    :---:     |     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |
 |  R$ 9,000.00    | 0.165%     |   R$ 36,092.60      | R$ 27,092.60        |4.010|24.932            |
 
+[Planilha com os dados de análise](https://drive.google.com/file/d/15Smv77qH5H9meRhkolSpDofnZjrcjbSJ/view?usp=sharing)
+
 ***
 
 Após a realização dos cálculos, percebemos um Valor Presente Líquido de R$ 27,092.60 o que torna o projeto lucrativo para um período de 26 meses, como Índice Benefício-Custo calculamos 4.010, o que nos diz que a cada 1 real investido temos um retorno de R$ 4.01, nos confirmando mais uma vez da viabilidade econômica do projeto e por fim temos que Período de Retorno é de 24.932 meses.
