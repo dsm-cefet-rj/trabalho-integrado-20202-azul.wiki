@@ -1,3 +1,8 @@
+#Custos do Projeto
+
+![Orcamento](https://user-images.githubusercontent.com/53018070/113616270-3f9dd300-962b-11eb-8adf-de1f81181192.JPG)
+
+
 # Controle de Qualidade
 O controle de qualidade será feito através de testes unitários para avaliar se o produto funciona da maneira esperada pelos desenvolvedores. Essas atividades de teste estão inseridas na fase de execução após a implementação das telas do projeto, o desenvolvimento do Front End e do Back End. Os testes levarão um total de 1 dia para serem executados.
 
