@@ -1,6 +1,6 @@
-#Custos do Projeto
+# Custos do Projeto
 
-![Orcamento](https://user-images.githubusercontent.com/53018070/113616270-3f9dd300-962b-11eb-8adf-de1f81181192.JPG)
+![Orcamento](https://user-images.githubusercontent.com/53018070/113616750-e3877e80-962b-11eb-8511-1bbe3e5d5cec.JPG)
 
 
 # Controle de Qualidade
