@@ -4,7 +4,7 @@
 
 
 # Controle de Qualidade
-O controle de qualidade será feito através de testes para avaliar se o produto funciona da maneira esperada pelos desenvolvedores. Essas atividades de teste estão inseridas na fase de execução após a implementação de cada atividade que compõe o projeto. Portanto teremos testes após o desenvolvimento do Front-End, após a implementação do redux para gerenciamento..., após o desenvolvimento do Back-End, do banco de dados e após a documentação da API REST. Por fim, o produto final como um todo será testado. Cada um desses testes levará um tempo de 1 dia com excessão do teste final do produto que levará um total de 10 dias para ser realizado.
+O controle de qualidade será feito através de testes para avaliar se o produto funciona da maneira esperada pelos desenvolvedores. Essas atividades de teste estão inseridas na fase de execução após a implementação de cada atividade que compõe o projeto. Portanto teremos testes após o desenvolvimento do Front-End, após a implementação do redux para gerenciamento de estados, após o desenvolvimento do Back-End, do banco de dados e após a documentação da API REST. Por fim, o produto final como um todo será testado. Cada um desses testes levará um tempo de 1 dia com excessão do teste final do produto que levará um total de 10 dias para ser realizado.
 
 Como ferramenta de controle de qualidade utilizamos o Diagrama de Ishikawa para verificar possíveis causas para caso o produto seja entregue com defeito.
 
