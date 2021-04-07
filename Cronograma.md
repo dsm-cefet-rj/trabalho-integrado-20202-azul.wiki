@@ -1,4 +1,5 @@
-![Cron_1](https://user-images.githubusercontent.com/53018070/113637912-104b8e00-964c-11eb-96f3-a30dff17685d.JPG)
-![Cron_2](https://user-images.githubusercontent.com/53018070/113637913-117cbb00-964c-11eb-9b08-b866e97cdbc2.JPG)
-![Cron_3](https://user-images.githubusercontent.com/53018070/113637914-117cbb00-964c-11eb-9cce-f75a48805dc2.JPG)
-![Cron_4](https://user-images.githubusercontent.com/53018070/113637916-117cbb00-964c-11eb-836f-2666390f2d99.JPG)
+# Cronograma
+![CRON_1](https://user-images.githubusercontent.com/53018070/113941877-546a9a00-97d6-11eb-8bdf-efe77816b6b9.JPG)
+![CRON_2](https://user-images.githubusercontent.com/53018070/113941881-559bc700-97d6-11eb-8a5b-fb2aecdf5ad3.JPG)
+![CRON_3](https://user-images.githubusercontent.com/53018070/113941883-559bc700-97d6-11eb-904b-478e237e29e6.JPG)
+![CRON_4](https://user-images.githubusercontent.com/53018070/113941885-56345d80-97d6-11eb-8d17-4ddd9c711374.JPG)
