@@ -1,5 +1,5 @@
 # Riscos, probabilidade e impacto
-![Riscos](https://user-images.githubusercontent.com/53018070/114249397-df7f9780-9970-11eb-954b-e8b172c9f156.JPG)
+![Riscos](https://user-images.githubusercontent.com/53018070/114251131-4bb0ca00-9976-11eb-9d02-fd5bb49398db.JPG)
 
 # Esquema de Comunicações
 Para o planejamento de comunicações do projeto fizemos a tabela do esquema de comunicações, nela estabelecemos o tipo de comunicação, o público-alvo, o método ao qual será feita a comunicação, a frequência com que ela será realizada, o formato de como será feita a comunicação e o remetente.
