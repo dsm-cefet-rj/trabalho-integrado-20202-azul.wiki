@@ -1,5 +1,5 @@
 # Riscos, probabilidade e impacto
-![Riscos_probal_impacto](https://user-images.githubusercontent.com/53018070/113626632-cb6a2c00-9638-11eb-9257-eea7498fcef4.JPG)
+![Riscos](https://user-images.githubusercontent.com/53018070/114249123-14d7b580-9970-11eb-9e87-e82717357659.JPG)
 
 
 # Esquema de Comunicações
