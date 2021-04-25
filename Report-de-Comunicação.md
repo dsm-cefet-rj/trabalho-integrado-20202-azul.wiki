@@ -8,7 +8,7 @@
 
 ****Resultado dos testes:****
 
-- Data: 
+- Data: 25/04/2021
 - Meio de comunicação: Teams
 - Envolvidos: Desenvolvedores e gerentes do projeto
 - Informações envolvidas: Report sobre os testes realizados para as últimas atividades trabalhadas.
