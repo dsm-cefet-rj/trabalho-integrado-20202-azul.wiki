@@ -3,7 +3,7 @@ O controle de qualidade é feito em cima de testes para as funcionalidades imple
 
 [Relatório de teste (Criação das rotas CRUD)](https://drive.google.com/file/d/1rZAMDhd2RKXUSqhR46DN8gFcKRGWVZh2/view?usp=sharing)
 
-**Atividade**|**    Status dos testes**|**Produto com defeito**|**            Motivo de atraso**|**Validação**
+**Atividade**|**Status dos testes**|**Produto com defeito**|**Motivo de atraso**|**Validação**
 :-----:|:-----:|:-----:|:-----:|:-----:
 Desenvolvimento do Front-End|           Completo|                 Não|-|100%
 Implementação do redux para gerenciamento de estados|           Incompleto|                 Sim|Falta de conhecimento da tecnologia em questão, falta de comprometimento de membros da equipe|50%
