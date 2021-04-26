@@ -1,6 +1,6 @@
 ****Status do projeto:****
 
-- Data: 24/01/2021 | das 14:01 até às 15:03
+- Data: 24/04/2021 | das 14:01 até às 15:03
 - Meio de comunicação: Teams
 - Envolvidos: Desenvolvedores e gerentes do projeto
 - Informações envolvidas: Status atual do projeto, report das atividades que foram trabalhadas.
