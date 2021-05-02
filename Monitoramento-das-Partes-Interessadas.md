@@ -1,1 +1,1 @@
-reswrf
+![partes interessadas](https://user-images.githubusercontent.com/50783909/116828126-211bf080-ab73-11eb-9722-b9afeb02646b.png)
