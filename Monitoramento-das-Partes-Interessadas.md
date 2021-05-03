@@ -1,1 +1,1 @@
-![Partes Interessadas](https://user-images.githubusercontent.com/50783909/116924024-b976ab80-ac2d-11eb-8a5d-71470ce9782a.png)
+![Partes Interessadas](https://user-images.githubusercontent.com/50783909/116929255-897ed680-ac34-11eb-97f5-8a633ebb564a.png)
